@@ -23,24 +23,54 @@ The platform was built with a focus on responsive design, usability, maintainabi
 
 ## Tech Stack
 
-### Frontend
-- React
-- Vite
+### Core Technologies
+- React 18
 - TypeScript
+- Vite
 - Tailwind CSS
 
 ### Backend & Database
 - Supabase
 - PostgreSQL
 
-## Responsibilities
+### UI Components & Styling
+- Radix UI
+- Shadcn UI ecosystem
+- Lucide React
+- Class Variance Authority
+- Tailwind Merge
+- Tailwind CSS Animate
 
-- Developed responsive user interfaces.
-- Implemented frontend functionality using React and TypeScript.
-- Built and integrated backend functionality with Supabase.
-- Managed application data using PostgreSQL.
-- Implemented responsive styling with Tailwind CSS.
-- Tested and deployed the website.
+### Routing & Data Management
+- React Router DOM
+- TanStack React Query
+
+### Forms & Validation
+- React Hook Form
+- Zod
+- Hookform Resolvers
+
+### Animation & Visualization
+- Framer Motion
+- Recharts
+- Embla Carousel
+- React Scroll Parallax
+
+### Additional Libraries
+- React Quill
+- React Day Picker
+- React Resizable Panels
+- Browser Image Compression
+- Hello Pangea Drag and Drop
+- Sonner Notifications
+- Vite PWA
+
+### Testing & Code Quality
+- Vitest
+- Playwright
+- React Testing Library
+- ESLint
+- TypeScript ESLint
 
 ## Live Preview
 
